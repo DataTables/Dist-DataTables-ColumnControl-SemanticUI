@@ -48,6 +48,7 @@
   --dtcc-dropdown_z-index: 11;
   --dtcc-dropdown-button_background: transparent;
   --dtcc-dropdown-button_border: none;
+  --dtcc-dropdown-button_border-radius: 0;
   --dtcc-dropdown-button_color: rgba(0,0,0,.87);
   --dtcc-dropdown-button_padding: .78571429rem 1.14285714rem;
   --dtcc-dropdown-button_hover-background: #f2f2f2;
@@ -303,6 +304,7 @@ div.dtcc-dropdown button.dtcc-button {
   width: 100%;
   padding: var(--dtcc-dropdown-button_padding);
   border: var(--dtcc-dropdown-button_border);
+  border-radius: var(--dtcc-dropdown-button_border-radius);
   background: var(--dtcc-dropdown-button_background);
   color: var(--dtcc-dropdown-button_color);
   text-align: left;
